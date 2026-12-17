@@ -696,9 +696,9 @@ h2 { font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem); line-height: 1.12; }
 .abertura-foto { position: absolute; inset: 0; z-index: -2; }
 .abertura-foto picture, .abertura-foto img { width: 100%; height: 100%; }
 .abertura-foto img { object-fit: cover; }
-.abertura-veu { position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgba(10, 28, 32, .92) 0%, rgba(10, 28, 32, .7) 45%, rgba(10, 28, 32, 0) 75%); }
+.abertura-veu { position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgba(10, 28, 32, .92) 0%, rgba(10, 28, 32, .8) 50%, rgba(10, 28, 32, .58) 85%, rgba(10, 28, 32, .4) 100%); }
 .abertura-texto { padding-block: var(--e-8) var(--e-6); }
-.abertura h1 { color: #fff; font-size: clamp(2.25rem, 1.6rem + 3vw, 3.75rem); max-width: 14ch; }
+.abertura h1 { color: #fff; text-shadow: 0 1px 12px rgba(0,0,0,.45); font-size: clamp(2.25rem, 1.6rem + 3vw, 3.75rem); max-width: 14ch; }
 .abertura .kicker { color: #E9E4DA; }
 .abertura .kicker::before { display: none; }
 .abertura-lead { margin-top: var(--e-4); font-size: var(--t-lead); max-width: 40ch; color: #F1EEE7; }
